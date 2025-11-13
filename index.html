@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante «Perú Tradición»</title>
+    <style>
+        body {
+            ;
+            ;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: url('https://images.unsplash.com/photo-1598514986880-4b7c0c4e77e8?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+            background-size: cover;
+            color: #333;
+        }
+
+        header {
+            background-color: rgba(44, 62, 80, 0.9);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #ecf0f1;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 1.1em;
+        }
+
+        .hero {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            background: url(vegeta.jpeg) center center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero h2 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 8px;
+        }
+
+        .menu-section {
+            margin-bottom: 40px;
+        }
+
+        .menu-section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            flex: 1 1 calc(33% - 20px);
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .card .info {
+            padding: 15px;
+        }
+
+        .card .info h3 {
+            margin: 0 0 10px;
+            color: #2c3e50;
+        }
+
+        .card .info p {
+            margin: 0 0 8px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #e67e22;
+            font-size: 1.2em;
+        }
+
+        @media (max-width: 768px) {
+            .card {
+                flex: 1 1 calc(50% - 20px);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .card {
+                flex: 1 1 100%;
+            }
+        }
+
+        .location {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .location h2 {
+            font-size: 2em;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .contact {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 2em;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .social {
+            margin: 20px 0;
+        }
+
+        .social a {
+            margin: 0 10px;
+            color: #2c3e50;
+            text-decoration: none;
+            font-size: 1.5em;
+        }
+
+        footer {
+            background-color: rgba(44, 62, 80, 0.9);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Restaurante «Perú Tradición»</h1>
+        <nav>
+            <a href="#menu">Menú</a>
+            <a href="#ubicacion">Ubicación</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h2>Sabores auténticos del Perú</h2>
+    </div>
+
+    <div class="container" id="menu">
+        <div class="menu-section">
+            <h2>Nuestros Platillos Típicos</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="raychu.jpg" alt="Ceviche de Pescado">
+                    <div class="info">
+                        <h3>Ceviche de Pescado</h3>
+                        <p>Fresco pescado marinado en limón, ají amarillo y cilantro.</p>
+                        <p class="price">S/ 38.00</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="yopi.jpg" alt="Lomo Saltado">
+                    <div class="info">
+                        <h3>Lomo Saltado</h3>
+                        <p>Clásico lomo saltado estilo criollo con arroz y papas.</p>
+                        <p class="price">S/ 34.00</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="aji.jpg" alt="Ají de Gallina">
+                    <div class="info">
+                        <h3>Ají de Gallina</h3>
+                        <p>Pollo deshilachado en salsa cremosa de ají amarillo y nueces.</p>
+                        <p class="price">S/ 30.00</p>
+                    </div>
+                </div>
+                <!-- Puedes añadir más platos aquí -->
+            </div>
+        </div>
+    </div>
+
+    <div class="container location" id="ubicacion">
+        <h2>Ubicación</h2>
+        <p><strong>Av. Las Palmeras 456, Sector Centro, Ica, Perú</strong></p>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1dXXXXXXX!2d-XX.XXXXXX!3d-XX.XXXXXX!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xXXXXXXXXXXXX:0xXXXXXXXXXXXX!2sAv.%20Las%20Palmeras%20456%2C%20Ica%2C%20Per%C3%BA!5e0!3m2!1ses-419!2sus!4vXXXXXXXXXXXX"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <div class="container contact" id="contacto">
+        <h2>Contacto</h2>
+        <p>Teléfono: (056) 765-432</p>
+        <p>Email: contacto@perutr adicion.pe</p>
+        <p>Horario de atención: 12:00 – 22:30 todos los días</p>
+        <div class="social">
+            <a href="https://facebook.com/perutr adicion" target="_blank">Facebook</a>
+            <a href="https://instagram.com/perutr adicion" target="_blank">Instagram</a>
+            <a href="https://tiktok.com/@perutr adicion" target="_blank">TikTok</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Restaurante «Perú Tradición». Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
